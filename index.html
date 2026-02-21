@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>🎉 My Fun Hub</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: linear-gradient(to right, #4facfe, #00f2fe);
+            text-align: center;
+            color: white;
+        }
+
+        header {
+            padding: 20px;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        nav button {
+            padding: 10px 20px;
+            margin: 10px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        nav button:hover {
+            background-color: #222;
+            color: white;
+        }
+
+        section {
+            display: none;
+            padding: 20px;
+        }
+
+        iframe {
+            width: 80%;
+            height: 400px;
+            border-radius: 12px;
+        }
+
+        .game-links a {
+            display: block;
+            margin: 10px;
+            font-size: 18px;
+            color: yellow;
+            text-decoration: none;
+        }
+
+        .game-links a:hover {
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+<header>🎉 My Fun Hub</header>
+
+<nav>
+    <button onclick="showSection('youtube')">🎥 Watch YouTube</button>
+    <button onclick="showSection('games')">🎮 Play Games</button>
+</nav>
+
+<section id="youtube">
+    <h2>Watch YouTube</h2>
+    <iframe 
+        src="https://www.youtube.com/embed/dQw4w9WgXcQ" 
+        allowfullscreen>
+    </iframe>
+</section>
+
+<section id="games">
+    <h2>Play Fun Games</h2>
+    <div class="game-links">
+        <a href="https://www.crazygames.com" target="_blank">Play on CrazyGames</a>
+        <a href="https://poki.com" target="_blank">Play on Poki</a>
+        <a href="https://www.coolmathgames.com" target="_blank">Play on Cool Math Games</a>
+    </div>
+</section>
+
+<script>
+function showSection(sectionId) {
+    document.getElementById('youtube').style.display = 'none';
+    document.getElementById('games').style.display = 'none';
+    document.getElementById(sectionId).style.display = 'block';
+}
+</script>
+
+</body>
+</html>
